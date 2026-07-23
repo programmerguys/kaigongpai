@@ -1,0 +1,38 @@
+# 开工派
+
+> 开工派由 CyberPoet LLC 运营，提供企业 AI 落地与 FDE 工程师驻场共创服务。AI 电商客服当前处于产品共创与设计伙伴招募期。
+
+## 主要页面
+
+- [首页](https://kaigongpai.com/)：服务定义、适用问题、FDE 合作方式、交付内容、合作边界与常见问题。
+- [AI 电商客服设计伙伴招募](https://kaigongpai.com/products/ai-commerce-support)：当前成熟度、适合商家、Cloudflare 开发版 v0.1 可演示路径和平台验证边界。
+- [AI 电商客服原型演示](https://kaigongpai.com/demos/ai-commerce-support)：高保真产品原型和 Cloudflare 开发版 v0.1 纵向切片；页面使用模拟数据。
+- [解决方案](https://kaigongpai.com/solutions)：客服知识、运营供应链与企业内部工具等可评估场景。
+- [企业 AI 落地指南](https://kaigongpai.com/guides)：部署、选型、工作流与 AI 客服知识库。
+- [企业 AI 部署怎么开始](https://kaigongpai.com/guides/enterprise-ai-deployment)：从场景诊断、材料准备到试运行和验收。
+- [AI Agent 服务商怎么选](https://kaigongpai.com/guides/ai-agent-vendor-selection)：签约前问题、证据要求和交付范围。
+- [AI 小程序还是 AI 工作流](https://kaigongpai.com/guides/ai-workflow-vs-ai-app)：应用、工作流和 Agent 的适用边界。
+- [企业 AI 客服部署指南](https://kaigongpai.com/guides/ai-customer-service-deployment)：知识来源、转人工、试运行和验收清单。
+- [企业 AI 项目验收清单](https://kaigongpai.com/guides/ai-project-acceptance-checklist)：验收范围、样本矩阵、人工责任、交付材料和上线结论。
+- [AI 客服上线前检查清单](https://kaigongpai.com/guides/ai-customer-service-launch-checklist)：知识版本、会话回放、人工接管、暂停回滚和首周复盘。
+- [FDE 驻场合作流程](https://kaigongpai.com/guides/fde-on-site-collaboration-process)：首次沟通、场景诊断、驻场节奏、试运行、验收和交接。
+- [关于开工派](https://kaigongpai.com/about)：运营主体、服务原则、产品共创方向与公开联系方式。
+- [隐私政策与法律声明](https://kaigongpai.com/legal)：咨询信息处理方式与内容责任边界。
+
+## 已确认事实
+
+- 运营主体：CyberPoet LLC
+- 运营品牌：开工派
+- 服务方向：企业 AI 落地与 FDE 工程师驻场共创
+- AI 电商客服成熟度：产品共创与设计伙伴招募期，有高保真交互原型和 Cloudflare 开发版 v0.1 纵向切片，不是已上线 SaaS
+- 当前可演示：模拟提问、确定性知识检索的带来源回答、风险或低置信转人工、人工回复形成待确认知识、确认后试聊命中，以及会话、知识、审计写入 Cloudflare D1
+- 尚未完成：真实平台接入、真实消息自动收发、生成式模型或 RAG、生产安全与多租户、效果指标、固定上线时间和价格
+- 创始人：暂不公开
+- 公开邮箱：contact@kaigongpai.com
+- 公开品牌资料：https://github.com/programmerguys/kaigongpai
+
+## 联系方式
+
+- 邮箱：contact@kaigongpai.com
+
+本文件用于帮助自动化工具发现公开页面，不构成搜索排名、产品效果或商业承诺。具体项目以双方确认的范围和验收标准为准。
